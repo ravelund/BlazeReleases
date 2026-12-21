@@ -1,0 +1,106 @@
+{
+ "stack": "Blaze 2026.12.21",
+ "tools": [
+  {
+   "name": "authblaze",
+   "version": "2026.12.18",
+   "bundle": "authblaze-2026.12.18.tar.gz",
+   "sha256": "63cf0d7b4f002077c66e012d8fdc6a380adc454f2297b98caa623c114a2e8d67",
+   "url": "https://github.com/ravelund/BlazeReleases/releases/download/v2026.12.21/authblaze-2026.12.18.tar.gz",
+   "capabilities": [
+    "subnet-move",
+    "trusted-cas",
+    "syslog"
+   ]
+  },
+  {
+   "name": "certblaze",
+   "version": "2026.12.18",
+   "bundle": "certblaze-2026.12.18.tar.gz",
+   "sha256": "1b3b0e6c353ca844eb4226cbf5b47d259aaa2dd6786bb7ed1e6a8f45d7248b21",
+   "url": "https://github.com/ravelund/BlazeReleases/releases/download/v2026.12.21/certblaze-2026.12.18.tar.gz",
+   "capabilities": [
+    "subnet-move",
+    "trusted-cas",
+    "syslog"
+   ]
+  },
+  {
+   "name": "netblaze",
+   "version": "2026.12.18.01",
+   "bundle": "netblaze-2026.12.18.01.tar.gz",
+   "sha256": "88d7e44ab6690e82daa70fb1ebc4749d0b26d2fe376e06b88d5250b9fac1c20c",
+   "url": "https://github.com/ravelund/BlazeReleases/releases/download/v2026.12.21/netblaze-2026.12.18.01.tar.gz",
+   "capabilities": [
+    "subnet-move",
+    "trusted-cas",
+    "syslog"
+   ]
+  },
+  {
+   "name": "apmblaze",
+   "version": "2026.12.18.01",
+   "bundle": "apmblaze-2026.12.18.01.tar.gz",
+   "sha256": "4a948108510e320d21ce84943bddf288f729e3d2055fa5749855de481ecfd4c7",
+   "url": "https://github.com/ravelund/BlazeReleases/releases/download/v2026.12.21/apmblaze-2026.12.18.01.tar.gz",
+   "capabilities": [
+    "subnet-move",
+    "trusted-cas",
+    "syslog"
+   ]
+  },
+  {
+   "name": "dnsblaze",
+   "version": "2026.12.18.01",
+   "bundle": "dnsblaze-2026.12.18.01.tar.gz",
+   "sha256": "32f9d262030a04a9ed0b36de41aa3dc0fbd7986c89f8e41187848f81fcf38e95",
+   "url": "https://github.com/ravelund/BlazeReleases/releases/download/v2026.12.21/dnsblaze-2026.12.18.01.tar.gz",
+   "capabilities": [
+    "subnet-move",
+    "trusted-cas",
+    "syslog"
+   ]
+  },
+  {
+   "name": "towerblaze",
+   "version": "2026.12.18.02",
+   "bundle": "towerblaze-2026.12.18.02.tar.gz",
+   "sha256": "49bcd18ef1c7b79ab72ce3614294e70ddb6eaca8b9da008aae5f7d5e3cfe33d0",
+   "url": "https://github.com/ravelund/BlazeReleases/releases/download/v2026.12.21/towerblaze-2026.12.18.02.tar.gz",
+   "capabilities": [
+    "trusted-cas",
+    "syslog",
+    "subnet-move",
+    "stack-member"
+   ]
+  },
+  {
+   "name": "proxyblaze",
+   "version": "2026.12.18.05",
+   "bundle": "proxyblaze-2026.12.18.05.tar.gz",
+   "sha256": "0592ae3ec3dd8f759ee2fc5f6ca681c8c143661d6b31cbab262382f65a70691d",
+   "url": "https://github.com/ravelund/BlazeReleases/releases/download/v2026.12.21/proxyblaze-2026.12.18.05.tar.gz",
+   "capabilities": [
+    "subnet-move",
+    "trusted-cas",
+    "edge-groups",
+    "syslog"
+   ]
+  },
+  {
+   "name": "backupblaze",
+   "version": "2026.12.18.01",
+   "bundle": "backupblaze-2026.12.18.01.tar.gz",
+   "sha256": "0244542d5f17219be22abe581c608162c450950b825838a0c4193727a854a610",
+   "url": "https://github.com/ravelund/BlazeReleases/releases/download/v2026.12.21/backupblaze-2026.12.18.01.tar.gz",
+   "capabilities": [
+    "trusted-cas",
+    "syslog",
+    "subnet-move",
+    "stack-member"
+   ]
+  }
+ ],
+ "images": [],
+ "blazemanager": "2026.12.20.07"
+}
